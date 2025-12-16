@@ -1,0 +1,2 @@
+# embedding_api
+用FastAPI暴露HTTP接口的一个用来做embedding的微服务
